@@ -1,6 +1,5 @@
 # Code and Proposed Dataset for APLER
 
-![APLER Framework](Framework.png)
 # APLER
 
 **Adaptive Latent Event Reasoning with Process Distillation for Document-Level Event Extraction**
@@ -27,7 +26,7 @@ Emergency-EE is a Chinese document-level emergency event extraction dataset comp
 
 - [Dataset files](data/)
 - [Dataset Card](data/DatasetCard.md)
-- [Annotation Guidelines](docs/ANNOTATION_GUIDELINES.md)
+- [Annotation Guidelines](data/ANNOTATION_GUIDELINES.md)
 
 ## Usage
 
@@ -116,8 +115,7 @@ python test.py --help
 | `train.py` | Model training entry point |
 | `test.py` | Event extraction evaluation entry point |
 | `requirements.txt` | Software dependencies |
-| `data/` | Emergency-EE dataset and dataset documentation |
-| `docs/` | Annotation guidelines |
+| `data/` | Emergency-EE dataset, dataset card and annotation guidelines |
 
 ## License
 
