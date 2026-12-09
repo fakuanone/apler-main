@@ -1,0 +1,43 @@
+APLER — NONCOMMERCIAL LICENSE NOTICE
+
+Scope
+-----
+The following licenses apply to materials in this repository to the extent
+that the respective rights holders are authorized to license them. The
+licenses are incorporated by reference at the URLs below. This notice does
+not modify the terms of either standard license.
+
+1. Software
+-----------
+Project-owned software is licensed under the PolyForm Noncommercial
+License 1.0.0 (SPDX: PolyForm-Noncommercial-1.0.0).
+
+License terms:
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+Reference copy:
+https://spdx.org/licenses/PolyForm-Noncommercial-1.0.0.html
+
+2. Dataset and documentation
+----------------------------
+Project-owned rights in Emergency-EE, its annotations, documentation and
+other original non-software materials are licensed under the Creative
+Commons Attribution-NonCommercial 4.0 International Public License
+(SPDX: CC-BY-NC-4.0).
+
+License terms:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+
+License overview:
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Attribution: APLER / Emergency-EE project contributors
+Source: https://github.com/fakuanone/apler-main
+
+3. Other permissions and third-party materials
+---------------------------------------------
+Commercial use outside the permissions of the applicable license requires
+separate authorization from the relevant rights holder. Third-party code,
+models, source texts and other materials retain their respective licenses
+and notices; this file does not replace or restrict those licenses or grant
+rights that the project does not control.
